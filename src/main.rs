@@ -1,7 +1,7 @@
 use std::io::stdin;
 
 fn main() {
-    while(true) {
+    loop {
         let mut input: String = String::new();
 
         println!("Which calculator would you like to use?\n1. Fuel Economy: MPG\n2. Fuel Use: Trip\n3. Fuel Cost: Trip\nQ. quit");
@@ -85,7 +85,6 @@ fn fuel_cost() {
     let mut input: String = String::new();
     let fuel_cost:f64;
     let mpg: f64;
-    let trip_cost:f64;
     let distance:f64;
     let gas_use:f64;
     let result:f64;
